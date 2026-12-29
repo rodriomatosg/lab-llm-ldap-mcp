@@ -1,0 +1,14 @@
+[Unit]
+Description=Chat del lab (Streamlit + LLM local)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=rodrigo
+WorkingDirectory=/home/rodrigo/chat-llm
+ExecStart=/home/rodrigo/llm-env/bin/streamlit run app.py --server.address 0.0.0.0 --server.port 8501 --server.sslCertFile certs/cert.pem --server.sslKeyFile certs/key.pem --server.headless true --browser.gatherUsageStats false
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,4 @@
+streamlit
+ldap3
+llama-cpp-python
+mcp[cli]<2

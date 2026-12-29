@@ -179,3 +179,26 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# --- Laboratorio ---
+# Certificados y secretos: nunca se suben
+certs/
+*.pem
+*.key
+.pgpass
+
+# Modelos: se descargan de Hugging Face
+modelos/
+*.gguf
+
+# Datos de Olist: se descargan de Kaggle
+datos-olist/
+*.csv
+*.zip
+
+# Entornos virtuales del laboratorio
+llm-env/
+mcp-env/
+
+# Copias de seguridad
+app_sin_mcp.py

@@ -1,0 +1,6 @@
+pandas
+sqlalchemy
+psycopg[binary]
+# Opcional, para generar el diagrama docs/olist.png:
+# eralchemy
+# graphviz

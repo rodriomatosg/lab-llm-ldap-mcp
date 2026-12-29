@@ -1,0 +1,15 @@
+[Unit]
+Description=Servidor MCP de Olist
+After=network-online.target postgresql.service
+Wants=network-online.target
+Requires=postgresql.service
+
+[Service]
+User=rodrigo
+WorkingDirectory=/home/rodrigo/mcp-olist
+ExecStart=/home/rodrigo/mcp-env/bin/python servidor.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
